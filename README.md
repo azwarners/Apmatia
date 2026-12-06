@@ -1,5 +1,16 @@
 # Apmatia
 
+## Architecture snapshot — 2026-12-06
+
+Model-independent agent identity, configuration, commissioning and authorization. Public prompt-only starter profiles and private clones; Ysparr provides chat transport, Redless executes delegated tasks, Sidecaravan owns memory content. Reusable persona/skill definitions may be supplied by ARFD.
+
+**Current state:** Starter catalog and public agent discovery are implemented; private identity integration has supporting Ysparr work, but complete assigned-tool invocation through ordinary chat remains unverified (#31).
+
+**Direction:** Prioritize end-to-end authorized tool calls (#31), private memory (#29), private discovery (#13) and asynchronous Redless delegation (#12). Expand starter catalog and lifecycle controls separately. Do not embed a general executor or memory store.
+
+See [ROADMAP.md](ROADMAP.md) and [GitHub Issues](https://github.com/azwarners/Apmatia/issues). The snapshot distinguishes current capabilities from plans; it is not a release or deployment verification.
+
+
 ## Starter agents and chat-client model selection
 
 Apmatia includes five bundled starter profiles: **Mira the Software Engineer** (design, debugging, review), **Luna the Linux Admin** (Linux operations and troubleshooting), **Rowan the Writer** (drafting and editing), **Belle the General Assistant** (general planning and explanations), and **Ivy the Creative Partner** (ideation and worldbuilding).
